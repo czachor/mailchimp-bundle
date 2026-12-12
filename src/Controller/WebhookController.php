@@ -7,7 +7,7 @@ use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\EventDispatcher\EventDispatcherInterface;
 use Symfony\Component\HttpFoundation\JsonResponse;
 use Symfony\Component\HttpFoundation\Request;
-use Symfony\Component\Routing\Annotation\Route; // @TODO: deprecated since Symfony 6.4/7.0
+use Symfony\Component\Routing\Attribute\Route;
 use Welp\MailchimpBundle\Provider\ListProviderInterface;
 use Welp\MailchimpBundle\Event\WebhookEvent;
 
